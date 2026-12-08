@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to see AirPods battery on Windows · FastPods</title>
+<meta name="description" content="Windows usually doesn&#x27;t show AirPods battery. Where to look, why the percentage is missing, and how to see left, right and case battery in the tray.">
+<link rel="canonical" href="https://lnmarques.github.io/fastpods/guides/airpods-battery-windows.html">
+<link rel="alternate" hreflang="pt-BR" href="https://lnmarques.github.io/fastpods/guides/pt/airpods-battery-windows.html">
+<link rel="alternate" hreflang="en" href="https://lnmarques.github.io/fastpods/guides/airpods-battery-windows.html">
+<link rel="alternate" hreflang="x-default" href="https://lnmarques.github.io/fastpods/guides/airpods-battery-windows.html">
+<meta property="og:title" content="How to see AirPods battery on Windows">
+<meta property="og:description" content="Windows usually doesn&#x27;t show AirPods battery. Where to look, why the percentage is missing, and how to see left, right and case battery in the tray.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://lnmarques.github.io/fastpods/guides/airpods-battery-windows.html">
+<link rel="icon" href="../logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How to see AirPods battery on Windows","description":"Windows usually doesn't show AirPods battery. Where to look, why the percentage is missing, and how to see left, right and case battery in the tray.","inLanguage":"en","dateModified":"2026-12-08","author":{"@type":"Organization","name":"LNM"},"mainEntityOfPage":"https://lnmarques.github.io/fastpods/guides/airpods-battery-windows.html"}</script>
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #fff; --card: #f5f5f7; --accent: #0067c0; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #98989d; --bg: #1c1c1e; --card: #2c2c2e; --accent: #4cc2ff; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 17px/1.65 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 72px; }
+  nav { display: flex; gap: 12px; align-items: center; font-size: 15px; }
+  nav img { width: 32px; height: 32px; border-radius: 8px; }
+  nav .sp { flex: 1; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 28px 0 8px; }
+  h2 { font-size: 22px; margin: 36px 0 6px; }
+  .cta { display: inline-block; margin: 20px 0 4px; padding: 12px 22px; border-radius: 10px; background: #0067c0; color: #fff !important; text-decoration: none; font-weight: 600; }
+  .note, footer { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 56px; }
+  a { color: var(--accent); }
+  li { margin: 4px 0; }
+  ul.list { padding-left: 20px; }
+</style>
+</head>
+<body>
+<main>
+  <nav><img src="../logo.png" alt=""><a href="../">FastPods</a> · <a href="../guides/">Guides</a><span class="sp"></span><a href="pt/airpods-battery-windows.html" hreflang="pt">Português</a></nav>
+  <h1>How to see AirPods battery on Windows</h1>
+
+<p>On an iPhone you just open the case to see your AirPods battery. On Windows, the earbuds connect and play music fine, but the battery percentage almost never shows up.</p>
+
+<h2>Where Windows shows battery</h2>
+<p>In <strong>Settings → Bluetooth &amp; devices</strong>, Windows shows the battery of devices that report it the standard Bluetooth way. AirPods send their battery in an Apple-specific format that Windows does not read. So usually nothing shows up there, or a value that never changes.</p>
+
+<h2>How to see the real battery</h2>
+<p>AirPods broadcast their battery over Bluetooth Low Energy when the case is opened or while they are in use. An app on your PC can listen for that signal and show the charge, in 10% steps (that is the precision the earbuds themselves report).</p>
+<p><strong>FastPods</strong> does exactly that: it shows left, right and case battery in a panel in the Windows tray, warns you when it is low and connects your AirPods with <strong>Ctrl+Alt+A</strong>. No driver and no Apple account needed.</p>
+<a class="cta" href="https://apps.microsoft.com/detail/9PLBRBPSC994?cid=guide-airpods-battery-windows-en">Get it from Microsoft Store</a>
+
+<h2>Tips</h2>
+<ul>
+  <li>Open the case near your PC to refresh the reading.</li>
+  <li>Your PC's Bluetooth must be on. FastPods has a button to turn Bluetooth on if it is off.</li>
+  <li>Works with AirPods, AirPods Pro and other models that send the same signal.</li>
+</ul>
+<p class="note">7-day free trial. No data collected.</p>
+
+  <footer>
+    <p><a href="../privacy.html">Privacy Policy</a> · © 2026 LNM</p>
+    <p>FastPods is an independent product by LNM and is not affiliated with, sponsored or endorsed by Apple Inc. AirPods is a trademark of Apple Inc.</p>
+  </footer>
+</main>
+</body>
+</html>

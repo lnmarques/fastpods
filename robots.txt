@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lnmarques.github.io/fastpods/sitemap.xml
